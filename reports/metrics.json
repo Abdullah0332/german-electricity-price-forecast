@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "data_first_hour_utc": "2022-12-31T23:00:00+00:00",
+    "data_last_hour_utc": "2026-11-30T22:00:00+00:00",
+    "folds": 6,
+    "test_days_per_fold": 56,
+    "test_hours_total": 8064
+  },
+  "overall": {
+    "naive_weekly": {
+      "mae": 44.9962,
+      "rmse": 68.122,
+      "mae_vs_naive_weekly": 1.0
+    },
+    "naive_daily": {
+      "mae": 33.5066,
+      "rmse": 51.7981,
+      "mae_vs_naive_weekly": 0.7447
+    },
+    "gbm_lags": {
+      "mae": 30.1669,
+      "rmse": 45.7223,
+      "mae_vs_naive_weekly": 0.6704
+    },
+    "gbm_lags_and_forecasts": {
+      "mae": 25.6912,
+      "rmse": 39.9826,
+      "mae_vs_naive_weekly": 0.571
+    }
+  },
+  "mae_per_fold": {
+    "1": {
+      "naive_weekly": 24.0488,
+      "naive_daily": 20.3045,
+      "gbm_lags": 17.0235,
+      "gbm_lags_and_forecasts": 12.1163
+    },
+    "2": {
+      "naive_weekly": 45.9506,
+      "naive_daily": 36.3922,
+      "gbm_lags": 28.532,
+      "gbm_lags_and_forecasts": 14.343
+    },
+    "3": {
+      "naive_weekly": 36.7211,
+      "naive_daily": 31.0504,
+      "gbm_lags": 23.1357,
+      "gbm_lags_and_forecasts": 17.6805
+    },
+    "4": {
+      "naive_weekly": 34.6467,
+      "naive_daily": 28.0304,
+      "gbm_lags": 25.2628,
+      "gbm_lags_and_forecasts": 25.9849
+    },
+    "5": {
+      "naive_weekly": 49.5355,
+      "naive_daily": 38.8112,
+      "gbm_lags": 37.8659,
+      "gbm_lags_and_forecasts": 33.3099
+    },
+    "6": {
+      "naive_weekly": 79.0501,
+      "naive_daily": 46.4434,
+      "gbm_lags": 49.1659,
+      "gbm_lags_and_forecasts": 50.6856
+    }
+  },
+  "folds": {
+    "1": {
+      "test_start": "2025-12-30",
+      "test_last_day": "2026-02-23",
+      "test_hours": 1344
+    },
+    "2": {
+      "test_start": "2026-02-24",
+      "test_last_day": "2026-04-20",
+      "test_hours": 1343
+    },
+    "3": {
+      "test_start": "2026-04-21",
+      "test_last_day": "2026-06-15",
+      "test_hours": 1344
+    },
+    "4": {
+      "test_start": "2026-06-16",
+      "test_last_day": "2026-08-10",
+      "test_hours": 1344
+    },
+    "5": {
+      "test_start": "2026-08-11",
+      "test_last_day": "2026-10-05",
+      "test_hours": 1344
+    },
+    "6": {
+      "test_start": "2026-10-06",
+      "test_last_day": "2026-11-30",
+      "test_hours": 1345
+    }
+  }
+}
