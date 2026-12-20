@@ -58,7 +58,7 @@ Expanding-window cross-validation over whole delivery days: six consecutive test
 
 ## How to run
 
-Python 3.10 or newer.
+Python 3.11 or newer.
 
 ```bash
 python -m venv .venv
@@ -79,7 +79,7 @@ pytest -q
 
 22 tests, no network access. Local runs took between 4 and 90 seconds depending on machine load, most of it in the one test that runs cross-validation on synthetic data. The SMARD client is tested against one real weekly price file kept in `tests/fixtures/` and a stubbed HTTP function. Feature and cross-validation tests use synthetic data built in `tests/conftest.py`; that data is only there to exercise the code and is not behind any number in this README.
 
-`.github/workflows/tests.yml` runs the suite on Python 3.11 and 3.13 on every push. Both jobs passed on 20 December 2026.
+`.github/workflows/tests.yml` runs the suite on Python 3.11 and 3.15 on every push. Both jobs passed on 20 December 2026.
 
 ## Results
 
