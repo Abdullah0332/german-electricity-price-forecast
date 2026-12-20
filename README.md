@@ -79,7 +79,7 @@ pytest -q
 
 22 tests, no network access. Local runs took between 4 and 90 seconds depending on machine load, most of it in the one test that runs cross-validation on synthetic data. The SMARD client is tested against one real weekly price file kept in `tests/fixtures/` and a stubbed HTTP function. Feature and cross-validation tests use synthetic data built in `tests/conftest.py`; that data is only there to exercise the code and is not behind any number in this README.
 
-`.github/workflows/tests.yml` is set up to run the suite on Python 3.11 and 3.13. It has not run yet (see "Not run yet").
+`.github/workflows/tests.yml` runs the suite on Python 3.11 and 3.13 on every push. Both jobs passed on 20 December 2026.
 
 ## Results
 
@@ -126,7 +126,6 @@ A possible explanation, not tested: prices in autumn 2026 were above most of the
 
 - Hyperparameter tuning. The GBM settings are fixed defaults. Tuning needs a validation split inside each training window so the test folds stay untouched. No extra data or hardware is needed, only the code and a few minutes of CPU.
 - Daily retraining. Each fold fits once and predicts 56 days. Refitting every day is closer to how a forecast would run in production and takes 336 model fits per variant. At 5 to 20 seconds per fit that is roughly half an hour to two hours per variant.
-- The GitHub Actions workflow. It is written but has not run, because the repository has not been pushed. It needs a GitHub repository with Actions enabled.
 - Any download window other than 2023-01-01 to 2026-12-01.
 
 ## Limitations
